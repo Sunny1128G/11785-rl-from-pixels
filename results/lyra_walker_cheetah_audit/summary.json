@@ -1,0 +1,332 @@
+{
+  "groups": {
+    "walker_planet": {
+      "full": {
+        "mean": 44.85692678280112,
+        "sd": 3.238537218267723
+      },
+      "early": {
+        "mean": 9.66205455688908,
+        "sd": 1.1981284714904654
+      },
+      "median_ms": {
+        "mean": 7.592951500000001,
+        "sd": 0.01217235314657795
+      },
+      "p95_ms": {
+        "mean": 7.6674877100000005,
+        "sd": 0.009420231416969252
+      }
+    },
+    "walker_dreamer": {
+      "full": {
+        "mean": 166.8915833927659,
+        "sd": 55.92246641561347
+      },
+      "early": {
+        "mean": 20.314163987338638,
+        "sd": 6.125688314480807
+      },
+      "median_ms": {
+        "mean": 0.2498472,
+        "sd": 0.0015513527403527463
+      },
+      "p95_ms": {
+        "mean": 0.2624915,
+        "sd": 0.001573475345771249
+      }
+    },
+    "cheetah_planet": {
+      "full": {
+        "mean": 15.618085912779517,
+        "sd": 14.262700679713122
+      },
+      "early": {
+        "mean": 2.8003503345750618,
+        "sd": 1.1375735566192393
+      },
+      "median_ms": {
+        "mean": 7.6918484,
+        "sd": 0.01967902985858273
+      },
+      "p95_ms": {
+        "mean": 7.7632744,
+        "sd": 0.011537455565461577
+      }
+    },
+    "cheetah_dreamer": {
+      "full": {
+        "mean": 21.008042281316403,
+        "sd": 22.997227192963987
+      },
+      "early": {
+        "mean": 6.159590259899911,
+        "sd": 5.222994209206888
+      },
+      "median_ms": {
+        "mean": 0.24915600000000002,
+        "sd": 0.002159595216701493
+      },
+      "p95_ms": {
+        "mean": 0.27077640999999997,
+        "sd": 0.012447237026414724
+      }
+    }
+  },
+  "paired_dreamer_minus_planet": {
+    "walker": {
+      "full": {
+        "mean": 122.0346566099648,
+        "ci95": [
+          49.388328512806964,
+          194.68098470712263
+        ],
+        "positive_pairs": 5
+      },
+      "early": {
+        "mean": 10.65210943044956,
+        "ci95": [
+          2.027179684932687,
+          19.277039175966433
+        ],
+        "positive_pairs": 5
+      },
+      "median_ms": {
+        "mean": -7.3431043,
+        "ci95": [
+          -7.358044151419558,
+          -7.328164448580442
+        ],
+        "positive_pairs": 0
+      }
+    },
+    "cheetah": {
+      "full": {
+        "mean": 5.389956368536887,
+        "ci95": [
+          -29.460354226396127,
+          40.2402669634699
+        ],
+        "positive_pairs": 1
+      },
+      "early": {
+        "mean": 3.359239925324849,
+        "ci95": [
+          -3.7196048646351003,
+          10.438084715284798
+        ],
+        "positive_pairs": 3
+      },
+      "median_ms": {
+        "mean": -7.4426924,
+        "ci95": [
+          -7.468367273497034,
+          -7.417017526502967
+        ],
+        "positive_pairs": 0
+      }
+    }
+  },
+  "files": [
+    {
+      "file": "results\\walker-cheetah-100k\\planet_walker\\seed_42\\eval.npz",
+      "eval_sha256": "4e6a5bd2006557af4147f0b4ba0baa4153ac01d027785c7d16186a965c292cfc",
+      "checkpoint_sha256": "ebd12874907df7145122e632ecdc91281554f966cbb00584096555fde7bb012c",
+      "checkpoint_present": true,
+      "checkpoint_hash_independently_matched": true,
+      "cpu": "x86_64",
+      "threads": 1,
+      "torch": "2.14.1+cu130"
+    },
+    {
+      "file": "results\\walker-cheetah-100k\\planet_walker\\seed_43\\eval.npz",
+      "eval_sha256": "b0112d58dfa3dbe8207ab72e268b93cf102ca88e201f2881ddafe1a2f196f21f",
+      "checkpoint_sha256": "7509c04c6a9d5dbe86cb16281aae6d51e0c87ec6a9e2b707f4901b369c1deb52",
+      "checkpoint_present": true,
+      "checkpoint_hash_independently_matched": true,
+      "cpu": "x86_64",
+      "threads": 1,
+      "torch": "2.14.1+cu130"
+    },
+    {
+      "file": "results\\walker-cheetah-100k\\planet_walker\\seed_44\\eval.npz",
+      "eval_sha256": "79fa8e142137fb4703fa7f55ec09d3b334694c75d97097366d3ba6ad3b8ee6a9",
+      "checkpoint_sha256": "2275088dcde372987484e34dfb95a6c450d01bc137e68c9a85a0995ccb1ef052",
+      "checkpoint_present": true,
+      "checkpoint_hash_independently_matched": true,
+      "cpu": "x86_64",
+      "threads": 1,
+      "torch": "2.14.1+cu130"
+    },
+    {
+      "file": "results\\walker-cheetah-100k\\planet_walker\\seed_45\\eval.npz",
+      "eval_sha256": "c423b8fd9bb98453c8a264df4840a2ff22d9d0e580f68277c27f903736e4a6f2",
+      "checkpoint_sha256": "d347825f5ea028353feb281631829361f765f35e0bd289cd77f3147b7072a331",
+      "checkpoint_present": true,
+      "checkpoint_hash_independently_matched": true,
+      "cpu": "x86_64",
+      "threads": 1,
+      "torch": "2.14.1+cu130"
+    },
+    {
+      "file": "results\\walker-cheetah-100k\\planet_walker\\seed_46\\eval.npz",
+      "eval_sha256": "95482088acd0ee76e8efbbb3031b9ae405e509116a74713b637d04a76f66a179",
+      "checkpoint_sha256": "93c994493696531aa94cb5d9d41c77e82e401d3357026b58b84537edc059bb3e",
+      "checkpoint_present": true,
+      "checkpoint_hash_independently_matched": true,
+      "cpu": "x86_64",
+      "threads": 1,
+      "torch": "2.14.1+cu130"
+    },
+    {
+      "file": "results\\walker-cheetah-100k\\dreamer_walker\\seed_42\\eval.npz",
+      "eval_sha256": "bf6a80ea50129443ae180cbe04083d0abfdacc236f68d876f529435ebfc3675a",
+      "checkpoint_sha256": "302e66f8a118198701d2034575d7dec4b929284ca9515d6ad7e0946bab677ef6",
+      "checkpoint_present": true,
+      "checkpoint_hash_independently_matched": true,
+      "cpu": "x86_64",
+      "threads": 1,
+      "torch": "2.14.1+cu130"
+    },
+    {
+      "file": "results\\walker-cheetah-100k\\dreamer_walker\\seed_43\\eval.npz",
+      "eval_sha256": "588662f3932e5974c08eac8460325248f14e60f7b62e115c24ca88f0bec0a4ca",
+      "checkpoint_sha256": "012c1e022f01ae80a2e45ecbbbf714f550643196ca7c5e7e4980673623a5b3ba",
+      "checkpoint_present": true,
+      "checkpoint_hash_independently_matched": true,
+      "cpu": "x86_64",
+      "threads": 1,
+      "torch": "2.14.1+cu130"
+    },
+    {
+      "file": "results\\walker-cheetah-100k\\dreamer_walker\\seed_44\\eval.npz",
+      "eval_sha256": "8b06c93a5e4ee8ee2be429d26257425800bdd6ba7e870f7052fb0c4b374f3033",
+      "checkpoint_sha256": "1fa3741fcafcb4a93a09dd5c3cb5df1e7779b4e0b698580d0e6406e491bffe7b",
+      "checkpoint_present": true,
+      "checkpoint_hash_independently_matched": true,
+      "cpu": "x86_64",
+      "threads": 1,
+      "torch": "2.14.1+cu130"
+    },
+    {
+      "file": "results\\walker-cheetah-100k\\dreamer_walker\\seed_45\\eval.npz",
+      "eval_sha256": "b0cdac451bb4c6f03fbbe077597915dfc5176d7459cc42ebe10184cd89fb206d",
+      "checkpoint_sha256": "e07acaaa350ef47518b6305436711b864991687993ccd13c2a9e779ad09b2ac3",
+      "checkpoint_present": true,
+      "checkpoint_hash_independently_matched": true,
+      "cpu": "x86_64",
+      "threads": 1,
+      "torch": "2.14.1+cu130"
+    },
+    {
+      "file": "results\\walker-cheetah-100k\\dreamer_walker\\seed_46\\eval.npz",
+      "eval_sha256": "f5184d2775d5da76d5cae21832fbe2d18a1dce3ab84d628b0b8aa42bc43b72b9",
+      "checkpoint_sha256": "c97059e4b67e169fd469b3ff1afa009b728ff8b0da30f84dd4fb64ffcd2df9f6",
+      "checkpoint_present": true,
+      "checkpoint_hash_independently_matched": true,
+      "cpu": "x86_64",
+      "threads": 1,
+      "torch": "2.14.1+cu130"
+    },
+    {
+      "file": "results\\walker-cheetah-100k\\planet_cheetah\\seed_42\\eval.npz",
+      "eval_sha256": "7adc55b5961a9196cc50ac1d5bd9943a622bc543dc468946a4d744fbd87c67c0",
+      "checkpoint_sha256": "16acd15c1712836a60f09fcfe94812267d4d3622b33b2e454d8cc606f2f1bd14",
+      "checkpoint_present": true,
+      "checkpoint_hash_independently_matched": true,
+      "cpu": "x86_64",
+      "threads": 1,
+      "torch": "2.14.1+cu130"
+    },
+    {
+      "file": "results\\walker-cheetah-100k\\planet_cheetah\\seed_43\\eval.npz",
+      "eval_sha256": "3c919f1c12d69e367b23a3bdc66df4d2472620b3a3f42bfec32805e1f6071987",
+      "checkpoint_sha256": "9f3eddadeb2fb363ef08015ee5a23494d9149066f4a0f8b276179bba0844232f",
+      "checkpoint_present": true,
+      "checkpoint_hash_independently_matched": true,
+      "cpu": "x86_64",
+      "threads": 1,
+      "torch": "2.14.1+cu130"
+    },
+    {
+      "file": "results\\walker-cheetah-100k\\planet_cheetah\\seed_44\\eval.npz",
+      "eval_sha256": "62fab393814d2de7bb9d1a69a4c480f927925ca3ce5b005fa567560a0a5fc962",
+      "checkpoint_sha256": "1e475431f6141a4cfa0bfca1cbefd9faf9ed72b07db01a9fc1c490aa84bec938",
+      "checkpoint_present": true,
+      "checkpoint_hash_independently_matched": true,
+      "cpu": "x86_64",
+      "threads": 1,
+      "torch": "2.14.1+cu130"
+    },
+    {
+      "file": "results\\walker-cheetah-100k\\planet_cheetah\\seed_45\\eval.npz",
+      "eval_sha256": "58e5452422f035676c00565afa066b4a5e685b0be916dac39c172a61b8c4856b",
+      "checkpoint_sha256": "fc09ebfec07272f404496362f0f3e3f5798d969e8c842b691811068e945c04b3",
+      "checkpoint_present": true,
+      "checkpoint_hash_independently_matched": true,
+      "cpu": "x86_64",
+      "threads": 1,
+      "torch": "2.14.1+cu130"
+    },
+    {
+      "file": "results\\walker-cheetah-100k\\planet_cheetah\\seed_46\\eval.npz",
+      "eval_sha256": "0001be7cedff2bc8cd85b0ef7dae5883658f82a3d69e120ab4db139f6eefc6c8",
+      "checkpoint_sha256": "b3fac8e2e70bdd745bcda0f30a0b191732c8128c4715e43caf1af12ba2e7ac98",
+      "checkpoint_present": true,
+      "checkpoint_hash_independently_matched": true,
+      "cpu": "x86_64",
+      "threads": 1,
+      "torch": "2.14.1+cu130"
+    },
+    {
+      "file": "results\\walker-cheetah-100k\\dreamer_cheetah\\seed_42\\eval.npz",
+      "eval_sha256": "5b5493aa8b527429a050e9884b1c539cf8fcff204cad0bd76336ccc3ea34d235",
+      "checkpoint_sha256": "533e67fd80c81d3e735e8b25581c102a4589082b18c213143b05a1ba9a85808f",
+      "checkpoint_present": true,
+      "checkpoint_hash_independently_matched": true,
+      "cpu": "x86_64",
+      "threads": 1,
+      "torch": "2.14.1+cu130"
+    },
+    {
+      "file": "results\\walker-cheetah-100k\\dreamer_cheetah\\seed_43\\eval.npz",
+      "eval_sha256": "6b199cfdc4fa408d8bf749e98bd682776b50bf586de7de0d88a223c5a6d865aa",
+      "checkpoint_sha256": "d7812a69d29e52bd8efbf3412db6bf21651415a760511bab06c9d42e6eae03fc",
+      "checkpoint_present": true,
+      "checkpoint_hash_independently_matched": true,
+      "cpu": "x86_64",
+      "threads": 1,
+      "torch": "2.14.1+cu130"
+    },
+    {
+      "file": "results\\walker-cheetah-100k\\dreamer_cheetah\\seed_44\\eval.npz",
+      "eval_sha256": "d919f5978a425218a8dc6a1d87fdc4a0e137b2ee574776369e1c2f01fea62531",
+      "checkpoint_sha256": "d79a36c072d890187eb96eedee396e685e2042b5de739f9ee4ba821536e29b72",
+      "checkpoint_present": true,
+      "checkpoint_hash_independently_matched": true,
+      "cpu": "x86_64",
+      "threads": 1,
+      "torch": "2.14.1+cu130"
+    },
+    {
+      "file": "results\\walker-cheetah-100k\\dreamer_cheetah\\seed_45\\eval.npz",
+      "eval_sha256": "eb1d67ce484bcdc3b841673beb382a408ed7aea3b230ca64fc8fc40e8ceb4908",
+      "checkpoint_sha256": "71feb857d3a62db1806029b349fac85b4b10f430e55deb1331f29805673645f5",
+      "checkpoint_present": true,
+      "checkpoint_hash_independently_matched": true,
+      "cpu": "x86_64",
+      "threads": 1,
+      "torch": "2.14.1+cu130"
+    },
+    {
+      "file": "results\\walker-cheetah-100k\\dreamer_cheetah\\seed_46\\eval.npz",
+      "eval_sha256": "0e0070f19c0081059c627c560f61d71cbf28a92a78701dd8693eb66dfebea2a5",
+      "checkpoint_sha256": "120beec86131ff2b0577bd89aa3ee5dca0f71623d0d407fa8e6744f31c5b0013",
+      "checkpoint_present": true,
+      "checkpoint_hash_independently_matched": true,
+      "cpu": "x86_64",
+      "threads": 1,
+      "torch": "2.14.1+cu130"
+    }
+  ]
+}

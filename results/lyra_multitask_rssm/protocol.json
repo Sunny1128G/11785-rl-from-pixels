@@ -1,0 +1,41 @@
+{
+  "source_commit": "300a48c099f6c0ade10adabe8e19a67dd691af56",
+  "versions": {
+    "torch": "2.11.0",
+    "numpy": "2.3.4",
+    "dm-control": "1.0.49",
+    "mujoco": "3.16.0"
+  },
+  "task_names": {
+    "walker": "walk",
+    "cheetah": "run"
+  },
+  "random_seeds": [
+    110,
+    111,
+    112
+  ],
+  "probe_seed": 113,
+  "frames": 160,
+  "contexts": [
+    5,
+    55,
+    105
+  ],
+  "horizon": 45,
+  "repeats": 2,
+  "threads": 2,
+  "output_sampling": "posterior/prior latents sampled; decoder and reward means",
+  "input_noise": false,
+  "layout": "C,W,H",
+  "motion_mask": "channel-mean temporal std > 0.02, evaluation-only",
+  "speed_probe": "reset velocities to zero, set named rootx velocity to walker 1 or cheetah 10; zero actions thereafter",
+  "zero_probe": "same reset seed and pose, all velocities zero, zero actions",
+  "source_hashes": {
+    "rssm_multitask.py": "19b2292f3216865d135f16d1a16dfa3e7940ee766a3fc01ea2f9860cc536daae",
+    "rssm_followup.py": "cf36a2c17096b60049764bb1616fa3b6a5b9f4454ab2b3c53d9f8afda582f8b4",
+    "rssm_diagnostics.py": "78ac44f7903689bd3ee6c2f64cc6398f96c6f07eec3e577cdaa35cef29b40cc8",
+    "planet.py": "c6fad5a9dd077e2f1e716b8420528c26683cae009afa94f7ba918197dc6e82ce",
+    "networks.py": "bbd9cd7445b7edb00b96565311a3d9522afeaf32d14f60804751da7b8e666cfe"
+  }
+}

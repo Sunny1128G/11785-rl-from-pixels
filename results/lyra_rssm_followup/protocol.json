@@ -1,0 +1,34 @@
+{
+  "data_sha256": "6698e66044c2d3873adea27b1835815b041b132ae060e9e671c0bd6ba42cdc7c",
+  "source_branch": "dreamerv1-100k",
+  "source_commit": "c1a9cc3",
+  "torch": "2.11.0+cpu",
+  "numpy": "2.3.4",
+  "python": "3.13.7",
+  "evaluation_seeds": [
+    110,
+    111,
+    112
+  ],
+  "frames_per_trajectory": 160,
+  "context_end_indices": [
+    5,
+    55,
+    105
+  ],
+  "horizon": 45,
+  "monte_carlo_repeats": 2,
+  "image_layout": "C,W,H",
+  "pixel_bit": 5,
+  "input_noise": false,
+  "posterior": "sample",
+  "prior": "sample for open-loop; mean for one-step diagnostic",
+  "reward_alignment": "state t+1 predicts stored transition reward t",
+  "motion_mask": "per-trajectory temporal pixel std, channel mean > 0.02; evaluation-only",
+  "source_hashes": {
+    "rssm_followup.py": "cf36a2c17096b60049764bb1616fa3b6a5b9f4454ab2b3c53d9f8afda582f8b4",
+    "rssm_diagnostics.py": "78ac44f7903689bd3ee6c2f64cc6398f96c6f07eec3e577cdaa35cef29b40cc8",
+    "planet.py": "a0a94f05a07976d9b7cbed7e4a37ab2a93ead62b078173c081ce7f82573ee7a3",
+    "networks.py": "bbd9cd7445b7edb00b96565311a3d9522afeaf32d14f60804751da7b8e666cfe"
+  }
+}

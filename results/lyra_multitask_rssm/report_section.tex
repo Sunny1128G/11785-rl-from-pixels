@@ -1,0 +1,41 @@
+% Suggested final-report subsection. Integrate figures using the host paths.
+\subsection{World-Model Prediction and Failure Diagnostics}
+We evaluated all twenty Walker-Walk and Cheetah-Run world-model checkpoints
+after verifying their hashes against the formal policy-evaluation artifacts.
+For each task, we collected three random-action trajectories using environment
+seeds 110--112, each with 160 observations. Every model used the same 480 frames
+and 477 aligned reward pairs, with two fixed latent-sampling repeats.
+We preserved the historical preprocessing and paired successor-state reward
+predictions with the preceding transition reward. Open-loop predictions used
+only actions and prior transitions for 45 steps after context lengths 5, 55,
+and 105. Output-distribution means were used without reward clipping.
+
+Walker posterior reward prediction achieved mean $R^2$ of
+$0.715\pm0.018$ for PlaNet and $0.550\pm0.085$ for DreamerV1; all ten models
+had positive pooled scores on these trajectories. Cheetah scores were
+$-0.643\pm0.686$ and $-0.760\pm0.883$, respectively, with negative values
+for three of five PlaNet models and all five DreamerV1 models.
+Here $\pm$ denotes sample standard deviation across five training seeds,
+after averaging the two inference repeats within each model.
+The target-mean reference used in $R^2$ is an oracle diagnostic constant,
+not a deployable policy. These fixed-data prediction metrics are distinct
+from the 1,000-step policy returns.
+
+We additionally compared paired zero-action trajectories from identical
+reset poses, with either zero initial velocity or an initial forward-velocity
+impulse of 1 for Walker and 10 for Cheetah. These engineered probes are not
+standard policy evaluations. In the Cheetah speed probe, the measured mean
+reward was 0.463, whereas PlaNet and DreamerV1 predicted only 0.0067 and 0.0097.
+After transition 30, the true mean remained 0.371 while predictions remained
+approximately 0.0067 and 0.0098. Thus the mismatch persisted beyond the
+initial ambiguity of inferring velocity from a single image.
+Walker showed early underprediction of high rewards and later overprediction
+as the uncontrolled body slowed or fell.
+
+The mean image-forecast error increased from horizon 1 to 45 in each model/task
+group, but reward-error growth was not universal. Persistence baselines and
+motion-region metrics contextualize background-dominated image errors.
+The diagnostics demonstrate task-dependent prediction limitations, but do not
+identify their training cause: replay coverage is unavailable, loss variants
+were not compared under matched training conditions, and these short random
+trajectories and probes cover only a small portion of each task's state space.
