@@ -1,0 +1,72 @@
+[
+  {
+    "seed": 100,
+    "steps": 1000,
+    "episode_complete": true,
+    "return_120": 1.219429841933034,
+    "episode_return": 14.16163196765706
+  },
+  {
+    "seed": 101,
+    "steps": 1000,
+    "episode_complete": true,
+    "return_120": 1.7260905643862496,
+    "episode_return": 94.87677806813151
+  },
+  {
+    "seed": 102,
+    "steps": 1000,
+    "episode_complete": true,
+    "return_120": 0.7949202241378635,
+    "episode_return": 54.6285151835669
+  },
+  {
+    "seed": 103,
+    "steps": 1000,
+    "episode_complete": true,
+    "return_120": 0.6296601370092048,
+    "episode_return": 11.72197943830055
+  },
+  {
+    "seed": 104,
+    "steps": 1000,
+    "episode_complete": true,
+    "return_120": 1.0093981053908576,
+    "episode_return": 14.413354342276575
+  },
+  {
+    "seed": 105,
+    "steps": 1000,
+    "episode_complete": true,
+    "return_120": 1.6081688138079555,
+    "episode_return": 72.65782299099664
+  },
+  {
+    "seed": 106,
+    "steps": 1000,
+    "episode_complete": true,
+    "return_120": 1.031295040442238,
+    "episode_return": 13.582675134853147
+  },
+  {
+    "seed": 107,
+    "steps": 1000,
+    "episode_complete": true,
+    "return_120": 0.7089491042679059,
+    "episode_return": 42.905313327281945
+  },
+  {
+    "seed": 108,
+    "steps": 1000,
+    "episode_complete": true,
+    "return_120": 1.0367181859477517,
+    "episode_return": 83.70824364955465
+  },
+  {
+    "seed": 109,
+    "steps": 1000,
+    "episode_complete": true,
+    "return_120": 0.7392524684624865,
+    "episode_return": 65.06975810907986
+  }
+]

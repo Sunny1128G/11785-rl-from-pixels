@@ -1,0 +1,75 @@
+{
+  "checkpoint": "/tmp/claude-0/-home-claude/d45171c5-91f9-51aa-8470-50a9c013309c/scratchpad/ablation/cartpole_planet_100k_seed42.pt",
+  "checkpoint_sha256": "8f6a0851c3edf68b003a509ef8afed15393b7864630794bf716445bf4a3e8df5",
+  "training_env_steps": 100000,
+  "evaluation_env_seeds": [
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109
+  ],
+  "max_steps": 1000,
+  "torch_threads": 1,
+  "torch_version": "2.15.0+cu132",
+  "processor": "x86_64",
+  "timing_reference": {
+    "configuration": "baseline",
+    "seed": 100,
+    "steps": [
+      0,
+      30,
+      60,
+      90
+    ]
+  },
+  "configurations": {
+    "baseline": {
+      "planning_horizon": 5,
+      "n_plans": 32,
+      "plan_optimization_iter": 2,
+      "top_k": 8
+    },
+    "horizon_3": {
+      "planning_horizon": 3,
+      "n_plans": 32,
+      "plan_optimization_iter": 2,
+      "top_k": 8
+    },
+    "horizon_8": {
+      "planning_horizon": 8,
+      "n_plans": 32,
+      "plan_optimization_iter": 2,
+      "top_k": 8
+    },
+    "candidates_16": {
+      "planning_horizon": 5,
+      "n_plans": 16,
+      "plan_optimization_iter": 2,
+      "top_k": 8
+    },
+    "candidates_64": {
+      "planning_horizon": 5,
+      "n_plans": 64,
+      "plan_optimization_iter": 2,
+      "top_k": 8
+    },
+    "iterations_1": {
+      "planning_horizon": 5,
+      "n_plans": 32,
+      "plan_optimization_iter": 1,
+      "top_k": 8
+    },
+    "iterations_4": {
+      "planning_horizon": 5,
+      "n_plans": 32,
+      "plan_optimization_iter": 4,
+      "top_k": 8
+    }
+  }
+}
