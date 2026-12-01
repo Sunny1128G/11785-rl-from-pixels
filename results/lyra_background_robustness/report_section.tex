@@ -1,0 +1,11 @@
+\paragraph{Background sensitivity.}
+We evaluated 25 frozen world models (five training seeds per task/model group)
+on three fixed random-action trajectories of 160 frames per task, using two
+paired posterior-sampling seeds. Segmentation masks protected agent geometry
+and a two-pixel margin while background pixels received tint, checkerboard,
+or temporally changing color overlays. Actions and reward targets were held
+fixed. We report paired changes across training seeds, rather than treating
+frames as independent runs. These diagnostics measure world-model sensitivity;
+they do not establish robustness of closed-loop policy returns. Small reward
+error changes must be interpreted alongside clean prediction quality because
+an inaccurate, nearly constant reward head can also be visually insensitive.

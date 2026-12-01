@@ -43,4 +43,4 @@ The first command evaluates all models on the saved inputs into a fresh director
 - Send the report and figures to Michael and narration to Runyu by December 1.
 - Record the agreed segment, review the merged video, and review the final paper section with the team.
 - Respond to RSSM questions with the scope limitations above.
-- Visual-background perturbation and causal coverage experiments are optional or require additional data; neither is claimed complete.
+- The optional visual-background world-model diagnostic is complete: see [protocol, results, and figures](../lyra_background_robustness/REPORT.md). It covers 25 frozen models and does not measure closed-loop policy robustness. Causal coverage experiments still require additional data.

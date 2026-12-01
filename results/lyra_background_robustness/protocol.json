@@ -1,0 +1,38 @@
+{
+  "conditions": [
+    "clean",
+    "tint25",
+    "tint50",
+    "checker50",
+    "flicker50"
+  ],
+  "models": 25,
+  "seeds": [
+    110,
+    111,
+    112
+  ],
+  "frames_per_trajectory": 160,
+  "repeats": 2,
+  "source_hashes": {
+    "background_robustness.py": "ee130c7b623d39cb5e53c6dbb77cf3524d120b346e36392a7d5475a618c5d66e",
+    "rssm_diagnostics.py": "78ac44f7903689bd3ee6c2f64cc6398f96c6f07eec3e577cdaa35cef29b40cc8",
+    "planet.py": "c6fad5a9dd077e2f1e716b8420528c26683cae009afa94f7ba918197dc6e82ce",
+    "networks.py": "bbd9cd7445b7edb00b96565311a3d9522afeaf32d14f60804751da7b8e666cfe"
+  },
+  "foreground_guard_pixels": 2,
+  "alpha": {
+    "tint25": 0.25,
+    "tint50": 0.5,
+    "checker50": 0.5,
+    "flicker50": 0.5
+  },
+  "versions": {
+    "torch": "2.11.0",
+    "numpy": "2.3.4",
+    "scipy": "1.16.2",
+    "dm-control": "1.0.49",
+    "mujoco": "3.16.0"
+  },
+  "scope": "fixed-trajectory world-model sensitivity; not closed-loop policy return"
+}

@@ -1,0 +1,7 @@
+{
+  "models": 25,
+  "condition_repeat_checks": 250,
+  "foreground_preserved": true,
+  "source_checkpoint_mask_hashes_verified": true,
+  "raw_metrics_recomputed": true
+}
